@@ -1,0 +1,9 @@
+streamlit
+vnstock>=3.5.0
+tensorflow
+scikit-learn
+pandas
+numpy
+plotly
+matplotlib
+openpyxl
